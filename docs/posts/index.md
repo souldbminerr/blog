@@ -2,6 +2,10 @@
 
 <ul class="post-list">
   <li>
+    <a href="./2026-09/qlaunch-ext-part1/">SNESRecomp Switch Port</a>
+    <span class="post-date">2026-09-26-</span>
+  </li>
+  <li>
     <a href="./2026-09/snesrecomp_switch/">SNESRecomp Switch Port</a>
     <span class="post-date">2026-09-12-</span>
   </li>
