@@ -2,6 +2,10 @@
 
 <ul class="post-list">
   <li>
+    <a href="./2026-12/hekate_plus/">Improving hekate</a>
+    <span class="post-date">2026-12-14</span>
+  </li>
+  <li>
     <a href="./2026-09/qlaunch-ext-part1/">qlaunch-ext part 1</a>
     <span class="post-date">2026-09-26</span>
   </li>
