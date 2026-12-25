@@ -2,6 +2,10 @@
 
 <ul class="post-list">
   <li>
+    <a href="./2026-12/kernel_exploit/">"s2 kernel exploit eta wen"</a>
+    <span class="post-date">2026-12-24</span>
+  </li>
+  <li>
     <a href="./2026-12/hekate_plus/">Improving hekate</a>
     <span class="post-date">2026-12-14</span>
   </li>
